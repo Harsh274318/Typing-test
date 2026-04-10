@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Typeracer X – How Fast Can You Type?</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Typeracer <span>X</span></h1>
+      <button id="theme-toggle">Dark Mode</button>
+    </header>
+
+    <div class="stats">
+      <div class="stat">
+        <span class="label">Time</span>
+        <span id="timer">60</span>s
+      </div>
+      <div class="stat">
+        <span class="label">WPM</span>
+        <span id="wpm">--</span>
+      </div>
+      <div class="stat">
+        <span class="label">Accuracy</span>
+        <span id="accuracy">--</span>%
+      </div>
+    </div>
+
+    <div class="typing-area">
+      <div id="text-display"></div>
+      <input type="text" id="input-field" autocomplete="off" autofocus placeholder="Click here and start typing..." />
+    </div>
+
+    <div class="progress-container">
+      <div class="progress-bar" id="progress-bar"></div>
+    </div>
+
+    <div class="controls">
+      <button id="reset-btn">New Text</button>
+      <select id="difficulty">
+        <option value="easy">Easy</option>
+        <option value="medium" selected>Medium</option>
+        <option value="hard">Hard</option>
+      </select>
+    </div>
+
+    <div class="result-modal" id="result-modal">
+      <div class="modal-content">
+        <h2>Congratulations! 🎉</h2>
+        <p>WPM: <strong id="final-wpm"></strong></p>
+        <p>Accuracy: <strong id="final-acc"></strong>%</p>
+        <p>Time: <strong id="final-time"></strong>s</p>
+        <button id="close-modal">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
